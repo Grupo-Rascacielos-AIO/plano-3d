@@ -1,0 +1,20 @@
+{
+  "name": "plano-3d",
+  "description": "Skill de Claude que convierte el plano 2D de una vivienda en una maqueta 3D interactiva que se gira y se amuebla.",
+  "owner": {
+    "name": "plano-3d"
+  },
+  "plugins": [
+    {
+      "name": "plano-3d",
+      "source": "./",
+      "skills": [
+        "./plano-3d"
+      ],
+      "description": "Convierte el plano 2D de una vivienda en una maqueta 3D interactiva, con muebles nórdicos o modernos.",
+      "version": "1.0.0",
+      "category": "inmobiliaria",
+      "tags": ["inmobiliaria", "plano", "3d", "espanol"]
+    }
+  ]
+}

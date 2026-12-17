@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+comprobacion.*
+maqueta.html
+plano-3d/herramientas/comprobar-trazado.html
