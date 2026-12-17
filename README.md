@@ -15,7 +15,7 @@ No hace falta saber programar ni instalar nada.
 
 ## Descárgala
 
-**[⬇️ Descargar plano-3d.zip](../../releases/latest/download/plano-3d.zip)**
+**[⬇️ Descargar plano-3d.zip](https://github.com/Grupo-Rascacielos-AIO/plano-3d/releases/latest/download/plano-3d.zip)**
 
 No lo descomprimas: el ZIP se sube tal cual.
 
